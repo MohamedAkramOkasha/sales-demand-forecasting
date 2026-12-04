@@ -1,0 +1,6 @@
+# Kaggle data (download from the competition page; train.csv is too big for GitHub)
+*.csv
+!outputs/submission.csv
+
+# Jupyter
+.ipynb_checkpoints/
